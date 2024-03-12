@@ -1,0 +1,6 @@
+{
+  "endpoints": [
+    {"name": "GitHub API", "url": "https://api.github.com/"},
+    {"name": "HTTPBin", "url": "https://httpbin.org/status/200"}
+  ]
+}
