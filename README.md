@@ -1,5 +1,7 @@
 # API Statusboard
 
+# API Statusboard
+
 A tiny solo project to probe a list of API health endpoints and render a simple statusboard (table, JSON, or HTML).
 
 - Input: JSON config with endpoints
