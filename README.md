@@ -18,3 +18,6 @@ A tiny solo project to probe a list of API health endpoints and render a simple 
 
 - This repo is intentionally minimal and not production-grade.
 - CI, tests, and examples may be added gradually as the project evolves.
+
+## Configuration
+See config.example.json for structure.
