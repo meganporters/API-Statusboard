@@ -108,10 +108,17 @@ if __name__ == "__main__":
     parser.add_argument("--output", help="Path to write output (for html/json)")
     args = parser.parse_args()
 
-    with open(args.config) as f:
+    from src.config import load_settings
+    cfg = load_settings(args.config)
+    endpoints = [Endpoint(**item) for item in cfg.endpoints]
+
+    # legacy: keep reading raw if needed
+    # with open(args.config) as f:
         data = json.load(f)
     endpoints = [Endpoint(**item) for item in data.get("endpoints", [])]
     results = probe(endpoints)
+
+    # in the future: support YAML config too
 
     if args.format == "table":
         print(as_table(results))
