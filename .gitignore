@@ -1,14 +1,14 @@
 # Byte-compiled / optimized / DLL files
 __pycache__/
-*.py[cod]
+build/
 *$py.class
 
 # Distribution / packaging
 .Python
-build/
 dist/
 .eggs/
 *.egg-info/
+*.py[cod]
 
 # Environments
 .env
